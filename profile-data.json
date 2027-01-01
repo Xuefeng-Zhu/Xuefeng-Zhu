@@ -1,17 +1,13 @@
 {
   "username": "Xuefeng-Zhu",
-  "generated_date": "2026-12-31",
-  "window_start": "2026-01-01",
-  "window_end": "2026-12-31",
+  "generated_date": "2027-01-01",
+  "window_start": "2026-01-02",
+  "window_end": "2027-01-01",
   "followers": 119,
-  "public_repos": 349,
+  "public_repos": 350,
   "project_stars": 284,
-  "visible_contributions": 6862,
+  "visible_contributions": 6921,
   "days": [
-    {
-      "date": "2026-01-01",
-      "count": 0
-    },
     {
       "date": "2026-01-02",
       "count": 0
@@ -1210,7 +1206,7 @@
     },
     {
       "date": "2026-10-28",
-      "count": 63
+      "count": 62
     },
     {
       "date": "2026-10-29",
@@ -1222,7 +1218,7 @@
     },
     {
       "date": "2026-10-31",
-      "count": 267
+      "count": 266
     },
     {
       "date": "2026-11-01",
@@ -1230,7 +1226,7 @@
     },
     {
       "date": "2026-11-02",
-      "count": 79
+      "count": 78
     },
     {
       "date": "2026-11-03",
@@ -1458,14 +1454,18 @@
     },
     {
       "date": "2026-12-29",
-      "count": 13
+      "count": 14
     },
     {
       "date": "2026-12-30",
-      "count": 18
+      "count": 31
     },
     {
       "date": "2026-12-31",
+      "count": 48
+    },
+    {
+      "date": "2027-01-01",
       "count": 2
     }
   ]
